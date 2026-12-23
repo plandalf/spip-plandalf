@@ -1,0 +1,9 @@
+<paquet prefix="plandalf" categorie="outil" version="1.0.0" etat="stable" compatibilite="[4.4.0;4.4.*]" logo="plandalf.png">
+	<nom>Plandalf</nom>
+	<auteur>Mitchell Flindell</auteur>
+	<licence lien="https://spdx.org/licenses/GPL-3.0-or-later.html">GPL-3.0-or-later</licence>
+	<necessite nom="PHP" compatibilite="[8.0.0;]" />
+	<pipeline nom="affichage_final" inclure="plandalf_pipelines.php" />
+	<pipeline nom="affiche_gauche" inclure="plandalf_pipelines.php" />
+	<menu nom="configurer_plandalf" titre="paquet-plandalf:plandalf_nom" parent="menu_configuration" icone="plandalf.png" />
+</paquet>

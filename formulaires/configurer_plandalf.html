@@ -1,0 +1,16 @@
+<div class="formulaire_spip">
+[<p class="reponse_formulaire reponse_formulaire_ok">(#ENV*{message_ok})</p>]
+[<p class="reponse_formulaire reponse_formulaire_erreur">(#ENV*{message_erreur})</p>]
+<form method="post" action="#ENV{action}">
+#ACTION_FORMULAIRE
+<div style="padding:1em">
+<label for="pdhost"><:plandalf:host:></label><br>
+<input class="text" style="width:100%" id="pdhost" name="host" value="#ENV{host}" required>
+<p><:plandalf:help:></p>
+<label for="pdmode"><:plandalf:mode:></label><br>
+<select id="pdmode" name="mode"><option value="live"><:plandalf:live:></option><option value="test"[(#ENV{mode}|=={test}|oui) selected]><:plandalf:test:></option></select>
+<p><:plandalf:hint:></p>
+<label><input type="checkbox" name="always" value="1"[(#ENV{always}|oui) checked]> <:plandalf:always:></label>
+</div>
+<p class="boutons"><input type="submit" class="submit" value="<:bouton_enregistrer:>"></p>
+</form></div>
